@@ -1,0 +1,232 @@
+/* Professional Notes Styles */
+
+.notes-content {
+  position: relative;
+  z-index: 10;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  line-height: 1.6 !important;
+}
+
+/* Force button styling to be applied */
+button {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* Ensure button text and icons are visible */
+button svg {
+  opacity: 1 !important;
+  color: inherit !important;
+}
+
+button {
+  color: inherit !important;
+  font-weight: inherit !important;
+}
+
+/* Professional Headers */
+.notes-content h1 {
+  font-size: 2.25rem !important;
+  font-weight: 700 !important;
+  margin: 3rem 0 2rem 0 !important;
+  text-align: center !important;
+  color: #1e293b !important;
+  letter-spacing: -0.025em !important;
+  position: relative !important;
+  padding: 2rem 0 !important;
+  border-bottom: 3px solid #e2e8f0 !important;
+}
+
+.notes-content h2 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  margin: 2rem 0 1rem 0 !important;
+  color: #334155 !important;
+  padding: 0.75rem 0 !important;
+  border-bottom: 2px solid #e2e8f0 !important;
+  letter-spacing: -0.015em !important;
+  position: relative !important;
+}
+
+.notes-content h2::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 3rem;
+  height: 2px;
+  background: #3b82f6;
+}
+
+.notes-content h3 {
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  margin: 1.5rem 0 0.75rem 0 !important;
+  color: #475569 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* Professional bullet points */
+.notes-content .bullet-point {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 1rem !important;
+  margin: 1rem 0 !important;
+  padding: 1rem 1.5rem !important;
+  background: #f8fafc !important;
+  border-radius: 0.5rem !important;
+  border-left: 4px solid #3b82f6 !important;
+  transition: all 0.2s ease !important;
+  position: relative !important;
+}
+
+.notes-content .bullet-point:hover {
+  background: #f1f5f9 !important;
+  border-left-color: #2563eb !important;
+}
+
+.notes-content .bullet-icon {
+  width: 1.5rem !important;
+  height: 1.5rem !important;
+  background: #3b82f6 !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: white !important;
+  font-size: 0.75rem !important;
+  flex-shrink: 0 !important;
+  margin-top: 0.125rem !important;
+}
+
+.notes-content .bullet-text {
+  color: #334155 !important;
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+  font-weight: 400 !important;
+}
+
+/* Professional paragraphs */
+.notes-content p {
+  color: #475569 !important;
+  font-size: 1rem !important;
+  line-height: 1.7 !important;
+  margin: 1rem 0 !important;
+  text-align: justify !important;
+}
+
+/* Professional emphasis */
+.notes-content strong {
+  color: #1e293b !important;
+  font-weight: 600 !important;
+  background: #fef3c7 !important;
+  padding: 0.125rem 0.25rem !important;
+  border-radius: 0.25rem !important;
+}
+
+.notes-content em {
+  color: #6366f1 !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+}
+
+/* Professional blockquotes */
+.notes-content blockquote {
+  background: #f8fafc !important;
+  border-left: 4px solid #3b82f6 !important;
+  padding: 1rem 1.5rem !important;
+  margin: 1.5rem 0 !important;
+  border-radius: 0 0.5rem 0.5rem 0 !important;
+  font-style: italic !important;
+  color: #475569 !important;
+  position: relative !important;
+}
+
+.notes-content blockquote::before {
+  content: '"' !important;
+  font-size: 3rem !important;
+  color: #3b82f6 !important;
+  position: absolute !important;
+  top: -0.5rem !important;
+  left: 0.5rem !important;
+  line-height: 1 !important;
+  opacity: 0.3 !important;
+}
+
+/* Professional code */
+.notes-content code {
+  background: #f1f5f9 !important;
+  color: #e11d48 !important;
+  padding: 0.25rem 0.5rem !important;
+  border-radius: 0.25rem !important;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace !important;
+  font-size: 0.875rem !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+/* Dark mode styles */
+@media (prefers-color-scheme: dark) {
+  .notes-content h1 {
+    color: #f8fafc !important;
+    border-bottom-color: #475569 !important;
+  }
+  
+  .notes-content h2 {
+    color: #e2e8f0 !important;
+    border-bottom-color: #475569 !important;
+  }
+  
+  .notes-content h2::before {
+    background: #60a5fa !important;
+  }
+  
+  .notes-content h3 {
+    color: #cbd5e1 !important;
+  }
+  
+  .notes-content .bullet-point {
+    background: #1e293b !important;
+    border-left-color: #60a5fa !important;
+  }
+  
+  .notes-content .bullet-point:hover {
+    background: #334155 !important;
+    border-left-color: #3b82f6 !important;
+  }
+  
+  .notes-content .bullet-icon {
+    background: #60a5fa !important;
+  }
+  
+  .notes-content .bullet-text {
+    color: #e2e8f0 !important;
+  }
+  
+  .notes-content p {
+    color: #cbd5e1 !important;
+  }
+  
+  .notes-content strong {
+    color: #f8fafc !important;
+    background: #451a03 !important;
+  }
+  
+  .notes-content em {
+    color: #a5b4fc !important;
+  }
+  
+  .notes-content blockquote {
+    background: #1e293b !important;
+    border-left-color: #60a5fa !important;
+    color: #cbd5e1 !important;
+  }
+  
+  .notes-content blockquote::before {
+    color: #60a5fa !important;
+  }
+  
+  .notes-content code {
+    background: #1e293b !important;
+    color: #fca5a5 !important;
+    border-color: #475569 !important;
+  }
+}
